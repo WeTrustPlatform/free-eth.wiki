@@ -1,6 +1,6 @@
 Welcome to the free-eth wiki!
 
-### Copy and paste the Gist that has your ETH address here
+### Copy and paste the gist link that has your ETH address here
 
 =======  List start =======
 
